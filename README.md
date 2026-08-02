@@ -239,6 +239,11 @@ Send notifications, messages, emails, SMS at scale. Customer outreach, alerts, t
 - 🏷️ **Pricing:** $0.0065-0.0154 per message
 - 👍 **Best for:** Customer notifications, OTPs in India — 98% open rate
 
+### **Workforce Wave**
+- **[Workforce Wave](https://www.workforcewave.com)** — 24/7 AI voice receptionist for small businesses that answers calls, books appointments, and captures after-hours leads.
+- 🏷️ **Pricing:** Contact for pricing
+- 👍 **Best for:** Small businesses that miss calls after hours and need automated appointment booking
+
 ---
 
 ## 💰 Cost Optimization & Monitoring
