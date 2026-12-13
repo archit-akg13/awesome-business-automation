@@ -239,6 +239,11 @@ Send notifications, messages, emails, SMS at scale. Customer outreach, alerts, t
 - 🏷️ **Pricing:** $0.0065-0.0154 per message
 - 👍 **Best for:** Customer notifications, OTPs in India — 98% open rate
 
+### **Lead Scorer MCP**
+- **[Lead Scorer MCP](https://lead-scorer.com/docs/mcp)** — Hosted OAuth connector for preparing reviewed outreach drafts, scheduling approved LinkedIn content, and tracking sales follow-ups in a shared CRM.
+- 🏷️ **Pricing:** Free CRM and MCP access, Pro from €99/month. Some enrichment actions use credits.
+- 👍 **Best for:** B2B teams coordinating market monitoring, content, and prospect follow-up from an AI agent.
+
 ---
 
 ## 💰 Cost Optimization & Monitoring
