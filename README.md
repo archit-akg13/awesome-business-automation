@@ -224,6 +224,11 @@ Move, transform, and orchestrate data workflows. ETL, ELT, batch and real-time p
 
 Send notifications, messages, emails, SMS at scale. Customer outreach, alerts, transactional messaging.
 
+### **FairValid**
+- **[FairValid](https://fairvalid.com)** — Checks supplied email lists before communication workflows through web upload, REST API or an official hosted MCP server; uncertain outcomes remain explicit.
+- 🏷️ **Pricing:** Account required; 300 monthly free credits shared with FairMatch, with paid credits available.
+- 👍 **Best for:** Checking contact lists before importing them into an outreach workflow; does not send email or guarantee delivery.
+
 ### **Twilio**
 - **[Twilio](https://www.twilio.com)** — SMS, voice, WhatsApp, email APIs. Global infrastructure, proven reliability.
 - 🏷️ **Pricing:** Pay-as-you-go ($0.0075/SMS, $0.02/call)
